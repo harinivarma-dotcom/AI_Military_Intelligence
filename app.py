@@ -330,7 +330,7 @@ st.sidebar.markdown(
 )
 
 PAGE = st.sidebar.radio(
-    "",
+    "Select Module",
     [
         "🏠 Home",
         "🌍 Global Threat Map",
