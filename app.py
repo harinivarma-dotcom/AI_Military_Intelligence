@@ -86,7 +86,7 @@ AI_Military_Intelligence
 # LOAD DATA
 # ============================================================
 
-@st.cache_resources
+@st.cache_data
 def load_data(file_path):
 
     df = pd.read_excel(
